@@ -1,17 +1,24 @@
-DSM SUPRA LIFE / B58 RACING STANDALONE MEDIA PAGE
+DSM Supra Life Standalone Media Page - FIXED
 
-Files included:
-- index.html
-- style.css
-- script.js
-- assets/photos/ actual uploaded Supra photos
-- assets/video/ uploaded MOV video
+This folder is self-contained.
+Photos are in: assets/photos/
+Video is in: assets/videos/dsm-supra-video.mp4
 
-How to use:
-1. Upload all contents of this folder to a GitHub repository.
-2. Deploy the repo to Vercel as a static site.
-3. Edit index.html to replace placeholder Instagram, YouTube, Facebook, TikTok, Venmo, Cash App, and PayPal links.
-4. Replace the QR placeholder with a real QR code image once the live URL is final.
+To test before GitHub/Vercel:
+1. Unzip the folder.
+2. Open index.html directly on your computer.
+3. You should see the photos and the video player.
+
+To upload to GitHub:
+- Upload ALL files and folders, not just index.html.
+- The assets folder must stay next to index.html.
+
+Buttons:
+- Top nav and quick buttons scroll to page sections.
+- Photo cards open a full-size lightbox.
+- Video plays the included MP4.
+- Social buttons currently go to Instagram, YouTube, Facebook, TikTok home pages.
+- Donate buttons currently go to Venmo, Cash App, and PayPal home pages.
 
 Important:
-Keep the assets folder next to index.html. Do not move the photos or video unless you update the paths in index.html.
+Replace the placeholder social and donation links in index.html with your real Venmo, Cash App, PayPal, Instagram, YouTube, Facebook, and TikTok links.
