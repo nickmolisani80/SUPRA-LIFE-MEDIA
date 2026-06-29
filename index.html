@@ -1,137 +1,96 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DSM Supra Life | Media Page</title>
-  <meta name="description" content="DSM Supra Life public media page with photos, videos, social links, events, and race fund support." />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DSM Supra Life | B58 Racing Media Page</title>
+<style>
+  *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:#070707;color:#fff;font-family:Arial,Helvetica,sans-serif} a{color:inherit;text-decoration:none} img,video{max-width:100%;display:block}
+  .top{position:sticky;top:0;z-index:10;background:#050505;border-bottom:1px solid #222;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.logo{font-size:28px;font-weight:900;font-style:italic;letter-spacing:-1px}.logo span{color:#e21b23}.tag{font-size:12px;letter-spacing:2px;color:#aaa;margin-top:-4px}.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;font-weight:800}.nav a{padding:9px 10px;border-radius:8px}.nav a:hover{background:#191919}.social{display:flex;gap:10px;font-weight:900}.social a{border:1px solid #333;padding:8px 10px;border-radius:8px;background:#111}.hero{min-height:620px;background:linear-gradient(90deg,rgba(0,0,0,.95),rgba(0,0,0,.55),rgba(0,0,0,.15)),url('assets/hero.jpg') center/cover no-repeat;display:flex;align-items:center;padding:52px 24px}.hero-inner{max-width:1180px;width:100%;margin:auto}.kicker{color:#e21b23;font-weight:900;letter-spacing:3px}.hero h1{font-size:clamp(52px,9vw,118px);line-height:.88;margin:12px 0 18px;font-style:italic;letter-spacing:-4px}.hero h1 span{color:#e21b23}.hero p{font-size:20px;max-width:520px;line-height:1.4;color:#eee}.quick{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 18px;border:1px solid #555;border-radius:8px;background:rgba(0,0,0,.55);font-weight:900}.btn.red{background:#e21b23;border-color:#e21b23}.wrap{max-width:1220px;margin:auto;padding:24px}.section{margin:24px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}.section h2{margin:0;font-size:28px;font-style:italic}.view{color:#e21b23;font-weight:900;font-size:13px}.grid{display:grid;gap:14px}.photos{grid-template-columns:repeat(4,1fr)}.card{background:#111;border:1px solid #333;border-radius:10px;overflow:hidden}.card img{width:100%;height:230px;object-fit:cover}.card .cap{padding:12px;font-weight:900}.video-box{background:#111;border:1px solid #333;border-radius:12px;overflow:hidden}.video-box video{width:100%;background:#000}.panels{grid-template-columns:1fr 1fr 1fr}.panel{background:#101010;border:1px solid #333;border-radius:12px;padding:18px}.panel h3{margin:0 0 16px;font-size:24px;font-style:italic}.update,.event,.follow-row{border-top:1px solid #333;padding:14px 0}.update:first-of-type,.event:first-of-type,.follow-row:first-of-type{border-top:0}.small-red{color:#e21b23;font-weight:900}.event{display:grid;grid-template-columns:70px 1fr auto;gap:12px;align-items:center}.date{border:1px solid #e21b23;border-radius:8px;text-align:center;padding:10px 4px;font-weight:900}.date b{font-size:28px;display:block}.mini-btn{background:#191919;border:1px solid #555;border-radius:7px;padding:8px 10px;font-weight:900;font-size:12px}.donate{background:#e21b23;border-radius:9px;padding:15px 18px;text-align:center;font-weight:900;font-size:18px;margin-top:14px;display:block}.venmo{color:#45aaf2;font-weight:900}.follow-row{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center}.icon{font-size:26px}.qr{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;background:#e8e8e8;color:#111;border-radius:12px;padding:22px;margin:28px 0}.fakeqr{width:140px;height:140px;background:repeating-linear-gradient(45deg,#111 0 6px,#fff 6px 12px);border:10px solid #fff;box-shadow:0 0 0 2px #111}.footer{border-top:1px solid #222;padding:24px;text-align:center;color:#aaa}.footer b{color:#fff}.note{background:#1b1b1b;border:1px solid #444;border-radius:10px;padding:14px;color:#ddd;margin-top:12px}
+  @media(max-width:900px){.photos,.panels{grid-template-columns:1fr}.card img{height:auto}.hero{min-height:560px}.event{grid-template-columns:60px 1fr}.event .mini-btn{grid-column:2}.qr{grid-template-columns:1fr}.top{position:relative}.social{width:100%}.hero h1{letter-spacing:-2px}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="DSM Supra Life home">
-      <span>B58</span><b>RACING</b><small>DSM Supra Life</small>
-    </a>
-    <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
-    <nav id="nav">
-      <a href="#photos">Photos</a>
-      <a href="#videos">Videos</a>
-      <a href="#updates">Updates</a>
-      <a href="#events">Events</a>
-      <a href="#social">Social</a>
-      <a href="#racefund" class="nav-donate">Race Fund</a>
-    </nav>
-  </header>
+<header class="top">
+  <div><div class="logo">B58 <span>RACING</span></div><div class="tag">DSM SUPRA LIFE</div></div>
+  <nav class="nav"><a href="#photos">PHOTOS</a><a href="#videos">VIDEOS</a><a href="#updates">UPDATES</a><a href="#events">EVENTS</a><a href="#social">SOCIAL</a><a href="#donate">RACEFUND</a></nav>
+  <div class="social"><a href="https://instagram.com/" target="_blank">IG</a><a href="https://youtube.com/" target="_blank">YT</a><a href="https://facebook.com/" target="_blank">FB</a><a href="https://tiktok.com/" target="_blank">TT</a></div>
+</header>
 
-  <main id="home">
-    <section class="hero">
-      <img src="assets/photos/hero-sunset-supra.jpg" alt="Silver Toyota GR Supra at sunset" />
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow">Public Media Page</p>
-        <h1>DSM<br>Supra<br><span>Life</span></h1>
-        <p class="tagline">Photos. Videos. Race updates. Built to perform. Driven to win.</p>
-        <div class="hero-actions">
-          <a href="#photos">View Photos</a>
-          <a href="#videos">Watch Video</a>
-          <a href="#racefund" class="red">Donate to Race Fund</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="quick-grid" aria-label="Quick links">
-      <a href="#photos">📷<span>Photos</span></a>
-      <a href="#videos">▶<span>Videos</span></a>
-      <a href="#social">📱<span>Social</span></a>
-      <a href="#racefund">♥<span>Race Fund</span></a>
-    </section>
-
-    <section id="photos" class="section">
-      <div class="section-head">
-        <div><p class="eyebrow">Gallery</p><h2>Featured Photos</h2></div>
-        <button id="viewAllPhotos">View all</button>
-      </div>
-      <div class="photo-grid">
-        <button class="photo-card wide" data-full="assets/photos/hero-sunset-supra.jpg"><img src="assets/photos/hero-sunset-supra.jpg" alt="Side view of Damian's Supra at sunset"><span>Sunset Profile</span></button>
-        <button class="photo-card" data-full="assets/photos/dyno-day.jpg"><img src="assets/photos/dyno-day.jpg" alt="Supra on dyno with hood open"><span>Dyno Day</span></button>
-        <button class="photo-card" data-full="assets/photos/engine-bay-front.jpg"><img src="assets/photos/engine-bay-front.jpg" alt="Supra engine bay from the front"><span>Engine Bay</span></button>
-        <button class="photo-card" data-full="assets/photos/turbo-closeup.jpg"><img src="assets/photos/turbo-closeup.jpg" alt="Blue turbo close up"><span>Turbo Setup</span></button>
-        <button class="photo-card" data-full="assets/photos/engine-inspection.jpg"><img src="assets/photos/engine-inspection.jpg" alt="Person inspecting Supra engine bay"><span>Behind the Build</span></button>
-      </div>
-    </section>
-
-    <section id="videos" class="section video-section">
-      <div class="section-head">
-        <div><p class="eyebrow">Video</p><h2>Featured Video</h2></div>
-      </div>
-      <div class="video-wrap">
-        <video controls playsinline preload="metadata" poster="assets/photos/dyno-day.jpg">
-          <source src="assets/videos/dsm-supra-video.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-        <div class="video-info">
-          <h3>DSM Supra Life — Latest Clip</h3>
-          <p>This video file is included inside the website folder as an MP4 so it should play on iPhone, desktop, Vercel, and GitHub Pages.</p>
-          <a href="assets/videos/dsm-supra-video.mp4" target="_blank" rel="noopener">Open video directly</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="three-col">
-      <article id="updates" class="panel">
-        <div class="panel-head"><h2>Latest Updates</h2><a href="#photos">View photos</a></div>
-        <div class="update"><img src="assets/photos/turbo-closeup.jpg" alt="Turbo"><div><b>Turbo Setup</b><p>Blue turbo and engine bay details from the current Supra build.</p></div></div>
-        <div class="update"><img src="assets/photos/dyno-day.jpg" alt="Dyno"><div><b>Dyno Day</b><p>Media from dyno setup and race prep.</p></div></div>
-        <div class="update"><img src="assets/photos/engine-inspection.jpg" alt="Inspection"><div><b>Behind the Scenes</b><p>Car show, pit, and build inspection moments.</p></div></div>
-      </article>
-
-      <article id="events" class="panel">
-        <div class="panel-head"><h2>Upcoming Events</h2><a href="https://www.google.com/search?q=Street+Car+Takeover+Maple+Grove" target="_blank" rel="noopener">Search events</a></div>
-        <div class="event"><time>Aug<br><b>14–15</b></time><div><b>Street Car Takeover</b><p>Maple Grove Raceway</p></div><a href="https://www.google.com/search?q=Street+Car+Takeover+Maple+Grove+August+14+15" target="_blank" rel="noopener">Info</a></div>
-        <div class="event"><time>TBD<br><b>2026</b></time><div><b>Dyno / Test Day</b><p>Photos, video, and race prep content.</p></div><a href="#videos">Video</a></div>
-        <div class="event"><time>TBD<br><b>2026</b></time><div><b>Roll Racing</b><p>Event clips and results will post here.</p></div><a href="#social">Follow</a></div>
-      </article>
-
-      <article id="social" class="panel social-panel">
-        <div class="panel-head"><h2>Follow & Connect</h2><a href="#contact">Contact</a></div>
-        <a class="social instagram" href="https://www.instagram.com/" target="_blank" rel="noopener"><span>Instagram</span><small>Replace with your real profile link</small></a>
-        <a class="social youtube" href="https://www.youtube.com/" target="_blank" rel="noopener"><span>YouTube</span><small>Replace with your channel link</small></a>
-        <a class="social facebook" href="https://www.facebook.com/" target="_blank" rel="noopener"><span>Facebook</span><small>Replace with your page link</small></a>
-        <a class="social tiktok" href="https://www.tiktok.com/" target="_blank" rel="noopener"><span>TikTok</span><small>Replace with your profile link</small></a>
-      </article>
-    </section>
-
-    <section id="racefund" class="racefund">
-      <div>
-        <p class="eyebrow">Support the build</p>
-        <h2>Donate to the Race Fund</h2>
-        <p>Help fuel events, tires, travel, testing, and media for DSM Supra Life.</p>
-      </div>
-      <div class="fund-buttons">
-        <a class="venmo" href="https://venmo.com/" target="_blank" rel="noopener">Donate with Venmo</a>
-        <a class="cashapp" href="https://cash.app/" target="_blank" rel="noopener">Cash App</a>
-        <a class="paypal" href="https://www.paypal.com/" target="_blank" rel="noopener">PayPal</a>
-      </div>
-      <p class="note">Edit these links in <b>index.html</b> once you know the exact Venmo/Cash App/PayPal URLs.</p>
-    </section>
-
-    <section class="qr-card" id="contact">
-      <div class="fake-qr" aria-label="QR placeholder">QR</div>
-      <div><h2>Scan to Visit DSM Supra Life</h2><p>Once this page is live on Vercel or GitHub Pages, replace this QR placeholder with a real QR code pointing to the public media page.</p></div>
-    </section>
-  </main>
-
-  <div class="lightbox" id="lightbox" hidden>
-    <button id="closeLightbox" aria-label="Close image">×</button>
-    <img id="lightboxImg" alt="Expanded Supra photo" />
+<section class="hero">
+  <div class="hero-inner">
+    <div class="kicker">PUBLIC MEDIA PAGE</div>
+    <h1>DSM<br>SUPRA<br><span>LIFE</span></h1>
+    <p>Photos, videos, race updates, social links, and support for Damian's 2021 Toyota GR Supra.</p>
+    <div class="quick"><a class="btn" href="#photos">📷 Photos</a><a class="btn" href="#videos">▶ Videos</a><a class="btn" href="#social">📱 Social</a><a class="btn red" href="#donate">♥ Donate to Racefund</a></div>
   </div>
+</section>
 
-  <footer>
-    <b>B58 <span>RACING</span></b>
-    <p>DSM Supra Life • Built to perform. Driven to win.</p>
-    <div><a href="#photos">Photos</a><a href="#videos">Videos</a><a href="#racefund">Race Fund</a></div>
-  </footer>
+<main class="wrap">
+  <section id="photos" class="section">
+    <div class="section-head"><h2>FEATURED PHOTOS</h2><a class="view" href="#photos">VIEW ALL ›</a></div>
+    <div class="grid photos">
+      <article class="card"><img src="assets/hero.jpg" alt="Silver Toyota GR Supra at sunset"><div class="cap">Sunset Supra Profile</div></article>
+      <article class="card"><img src="assets/engine3.jpg" alt="Supra engine bay at car show"><div class="cap">Engine Bay Walkaround</div></article>
+      <article class="card"><img src="assets/engine2.jpg" alt="Blue turbo in Supra engine bay"><div class="cap">Turbo Setup</div></article>
+      <article class="card"><img src="assets/engine1.jpg" alt="Supra hood open engine bay"><div class="cap">Build Details</div></article>
+    </div>
+  </section>
 
-  <script src="script.js"></script>
+  <section id="videos" class="section">
+    <div class="section-head"><h2>FEATURED VIDEO</h2><a class="view" href="#videos">WATCH ›</a></div>
+    <div class="video-box">
+      <video controls preload="metadata" poster="assets/poster.jpg">
+        <source src="assets/supra-video.mp4" type="video/mp4">
+        Your browser cannot play this video. Open assets/supra-video.mp4 directly.
+      </video>
+    </div>
+  </section>
+
+  <section class="grid panels">
+    <div id="updates" class="panel">
+      <h3>LATEST UPDATES</h3>
+      <div class="update"><b>Media Page Launch</b><br><span class="small-red">DSM Supra Life</span><br>Photos and video now live for fans and friends.</div>
+      <div class="update"><b>Build Spotlight</b><br><span class="small-red">B58 Racing</span><br>Engine bay, turbo setup, and behind-the-scenes content.</div>
+      <div class="update"><b>Race Prep</b><br><span class="small-red">Coming Soon</span><br>More track photos, results, and event posts will be added here.</div>
+    </div>
+
+    <div id="events" class="panel">
+      <h3>UPCOMING EVENTS</h3>
+      <div class="event"><div class="date">AUG<b>14</b></div><div><b>Street Car Takeover</b><br>Maple Grove Raceway</div><a class="mini-btn" href="https://streetcartakeover.com/" target="_blank">INFO</a></div>
+      <div class="event"><div class="date">TBD<b>--</b></div><div><b>Test & Tune</b><br>Local track session</div><a class="mini-btn" href="#social">POSTS</a></div>
+      <div class="event"><div class="date">TBD<b>--</b></div><div><b>Roll Racing</b><br>Event updates soon</div><a class="mini-btn" href="#social">FOLLOW</a></div>
+    </div>
+
+    <div id="social" class="panel">
+      <h3>FOLLOW & CONNECT</h3>
+      <div class="follow-row"><div class="icon">📸</div><div><b>Instagram</b><br>@b58racing</div><a class="mini-btn" href="https://instagram.com/" target="_blank">FOLLOW</a></div>
+      <div class="follow-row"><div class="icon">▶</div><div><b>YouTube</b><br>B58 Racing</div><a class="mini-btn" href="https://youtube.com/" target="_blank">SUBSCRIBE</a></div>
+      <div class="follow-row"><div class="icon">f</div><div><b>Facebook</b><br>B58 Racing</div><a class="mini-btn" href="https://facebook.com/" target="_blank">FOLLOW</a></div>
+      <div class="follow-row"><div class="icon">♪</div><div><b>TikTok</b><br>@b58racing</div><a class="mini-btn" href="https://tiktok.com/" target="_blank">FOLLOW</a></div>
+    </div>
+  </section>
+
+  <section id="donate" class="section grid panels" style="grid-template-columns:1fr 1fr;">
+    <div class="panel">
+      <h3>JOIN THE JOURNEY</h3>
+      <p>Your support helps fuel the build, race weekends, travel, tires, testing, and content creation.</p>
+      <a class="donate" href="https://venmo.com/" target="_blank">♥ DONATE TO RACEFUND</a>
+      <p>Secure donation link via <span class="venmo">Venmo</span>. Replace this with your exact Venmo link when ready.</p>
+    </div>
+    <div class="panel">
+      <h3>MERCH / SPONSORS</h3>
+      <p>Use this area for future shirt links, sponsor callouts, decals, banners, and partner logos.</p>
+      <a class="btn" href="mailto:nickmolisani80@gmail.com">Contact for Sponsorship</a>
+    </div>
+  </section>
+
+  <section class="qr">
+    <div class="fakeqr" aria-label="QR code placeholder"></div>
+    <div><h2 style="margin:0">SCAN TO VISIT <span style="color:#e21b23">DSM SUPRA LIFE</span></h2><p>Use this area for the real QR code once the page is live on Vercel or GitHub Pages.</p><p><b>Photos • Videos • Social • Racefund • Updates</b></p></div>
+  </section>
+</main>
+
+<footer class="footer"><b>B58 RACING</b> · DSM SUPRA LIFE · BUILT TO PERFORM. DRIVEN TO WIN.</footer>
 </body>
 </html>

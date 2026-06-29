@@ -1,24 +1,23 @@
-DSM Supra Life Standalone Media Page - FIXED
+DSM Supra Life Media Page - WORKING STATIC VERSION
 
-This folder is self-contained.
-Photos are in: assets/photos/
-Video is in: assets/videos/dsm-supra-video.mp4
+Open index.html in Safari/Chrome to preview.
 
-To test before GitHub/Vercel:
-1. Unzip the folder.
-2. Open index.html directly on your computer.
-3. You should see the photos and the video player.
+Files included:
+- index.html
+- assets/hero.jpg
+- assets/engine1.jpg
+- assets/engine2.jpg
+- assets/engine3.jpg
+- assets/poster.jpg
+- assets/supra-video.mp4
 
-To upload to GitHub:
-- Upload ALL files and folders, not just index.html.
-- The assets folder must stay next to index.html.
+To use on GitHub/Vercel:
+Upload the entire folder contents exactly as-is.
+Do not rename the assets folder unless you update the file paths in index.html.
 
-Buttons:
-- Top nav and quick buttons scroll to page sections.
-- Photo cards open a full-size lightbox.
-- Video plays the included MP4.
-- Social buttons currently go to Instagram, YouTube, Facebook, TikTok home pages.
-- Donate buttons currently go to Venmo, Cash App, and PayPal home pages.
-
-Important:
-Replace the placeholder social and donation links in index.html with your real Venmo, Cash App, PayPal, Instagram, YouTube, Facebook, and TikTok links.
+Update these placeholder links in index.html:
+- Instagram
+- YouTube
+- Facebook
+- TikTok
+- Venmo Racefund
